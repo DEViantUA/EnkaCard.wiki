@@ -83,7 +83,7 @@ print(result)
 * Значение: bool
 * Пример bool: ```EnkaGenshinGeneration(hide = True)```
 -----
-* <code>dowload</code> - Will return ready images for further work with them. (If not specified, then the finished results will be saved in the directory of the executable file in the folder and return None: ```EnkaImg```)
+* <code>dowload</code> - вернет результат обработки в формате PIL.ImageFile если параметр не задан, возвращается None, а результат сохраняется в каталог в папку: ```EnkaImg```)
 * Значение: bool
 * Пример bool: ```EnkaGenshinGeneration(dowload = True)```
 -----
