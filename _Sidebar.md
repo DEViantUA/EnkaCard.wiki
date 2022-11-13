@@ -1,0 +1,1 @@
+![banner](https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/banner.jpg)
