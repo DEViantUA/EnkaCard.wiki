@@ -99,22 +99,16 @@ print(result)
 
 
 ## Поддерживаемые языки
-| Languege    |  Code   |
-|-------------|---------|
-|  English    |     en  |
-|  русский    |     ru  |
-|  Tiếng Việt |     vi  |
-|  ไทย        |     th  |
-|  português  |     pt  |
-|  한국어      |     kr  |
-|  日本語      |     jp  |
-|  中文        |     zh  |
-|  Indonesian |     id  |
-|  français   |     fr  |
-|  español    |     es  |
-|  deutsch    |     de  |
-|  Taiwan     |    cht  |
-|  Chinese    |    chs  |
+| Язык|  Код | Язык |  Код |
+|-------------|---------|-------------|---------|
+|  English    |     en  |  русский    |     ru  |
+|  Tiếng Việt |     vi  |  ไทย        |     th  |
+|  português  |     pt  | 한국어      |     kr  |
+|  日本語      |     jp  | 中文        |     zh  |
+|  中文        |     zh  | Indonesian |     id  |
+|  français   |     fr  | español    |     es  |
+|  deutsch    |     de  | Taiwan     |    cht  |
+|  Chinese    |    chs  |      |      |
 
 ## Демонстрация результатов:
 
