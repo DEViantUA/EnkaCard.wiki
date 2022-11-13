@@ -6,8 +6,8 @@
 Оболочка для [EnkaNetwork.py](https://github.com/mrwan200/EnkaNetwork.py) для создания карточек персонажей в Python.
 
 ## Навигация
-* Установка
-* Зависимости
+* [Установка](https://github.com/DEViantUA/EnkaNetworkCard#установка)
+* [Зависимости](https://github.com/DEViantUA/EnkaNetworkCard#зависимости)
 * Запуск
 * Классы/Методы/Аргументы и их описание.
 * Поддерживаемые языки
