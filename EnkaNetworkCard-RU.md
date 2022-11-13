@@ -68,32 +68,32 @@ print(result)
 -----
 * <code>name</code> - Needed if you want to get certain characters.
 * Значение: str
-* Example str one character: ```EnkaGenshinGeneration(name = "Klee")```
-* Example str two or more characters: ```EnkaGenshinGeneration(name = "Klee, Albedo, ...")```
+* Пример str для одного персонажа: ```EnkaGenshinGeneration(name = "Klee")```
+* Пример str для двух и больше персонажей: ```EnkaGenshinGeneration(name = "Klee, Albedo, ...")```
 -----
-* <code>adapt</code> - Adapt background to custom image.
+* <code>adapt</code> - Адаптирует фон под пользовательское изображения.
 * Значение: bool
-* Example bool: ```EnkaGenshinGeneration(img = "img.png", adapt = True)```
+* Пример bool: ```EnkaGenshinGeneration(img = "img.png", adapt = True)```
 -----
-* <code>randomImg</code> - Random selection of custom images from the list.
+* <code>randomImg</code> - Случайный выбор изображения из списка аргумента: <code>img</code> .
 * Значение: bool
-* Example bool: ```EnkaGenshinGeneration(img = [Image.open("img.png"), "img.png"], randomImg = True)``` - If img is not a list, then randomImg is ignored.
+* Пример bool: ```EnkaGenshinGeneration(img = [Image.open("img.png"), "img.png"], randomImg = True)``` - Если аргумент <code>img</code> не список, то данный аргумент игнорируется.
 -----
-* <code>hide</code> - Hide the UID on the character card.
+* <code>hide</code> - Прячет UID на карточке персонажа.
 * Значение: bool
-* Example bool: ```EnkaGenshinGeneration(hide = True)```
+* Пример bool: ```EnkaGenshinGeneration(hide = True)```
 -----
 * <code>dowload</code> - Will return ready images for further work with them. (If not specified, then the finished results will be saved in the directory of the executable file in the folder and return None: ```EnkaImg```)
 * Значение: bool
-* Example bool: ```EnkaGenshinGeneration(dowload = True)```
+* Пример bool: ```EnkaGenshinGeneration(dowload = True)```
 -----
-The main function of the class: <code>start</code> takes a ```uids``` argument
-### Function argument description::
-* ```uids``` - Game UID in the game Genshin Impact.
+Основная функция класса: <code>start</code> принимает аргумент ```uids```
+### Описание аргументов функции:
+* ```uids``` - Игровой UID в игре Genshin Impact.
 * Значение: int, str
-* Example int: ```EnkaGenshinGeneration().start(uids = 757562748)```
-* Example str one UID: ```EnkaGenshinGeneration().start(uids = "757562748")```
-* Example str two or more UID: ```EnkaGenshinGeneration().start(uids = "757562748,544523587,874385763")```
+* Пример int: ```EnkaGenshinGeneration().start(uids = 757562748)```
+* Пример str один UID: ```EnkaGenshinGeneration().start(uids = 757562748)```
+* Пример str два и больше UID: ```EnkaGenshinGeneration().start(uids = "757562748,544523587,874385763")```
 
 
 ## Поддерживаемые языки
