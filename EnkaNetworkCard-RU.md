@@ -121,7 +121,13 @@ print(result)
 
 ## Демонстрация результатов:
 
-### Результат пользовательских изображений с адаптацией..
+### Результат пользовательских изображений с адаптацией. (template= 1)
 <img src= "https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example1.png" width='300' alt="Example1"/> <img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example2.png" width='300' alt="Example2"/>  
-### Обычный результат.
-<img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example3.png" width='300' alt="Example3"/> <img src= "https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example4.png"  width='300' alt="Example4"/> 
+### Обычный результат. (template = 1)
+<img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example3.png" width='300' alt="Example3"/> <img src= "https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example4.png"  width='300' alt="Example4"/>
+
+### Результат пользовательских изображений с адаптацией (template= 2).
+<img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example5.png.png" width='300' alt="namecard = True"/> <img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example6.png.png" width='300' alt="namecard = False"/> 
+
+### Обычный результат. (template= 2).
+<img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example8.png.png" width='300' alt="namecard = True"/> <img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/Example7.png.png" width='300' alt="namecard = False"/>  
