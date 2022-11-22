@@ -48,7 +48,7 @@ print(result)
 ```
 
 ## Классы/Методы/Аргументы и их описание.:
-Основный класс: <code>EnkaGenshinGeneration</code> содержит следующие аргументы: <code>lang</code>,<code>img</code>,<code>charterImg</code>,<code>name</code>,<code>adapt</code>,<code>randomImg</code>,<code>hide</code>,<code>dowload</code>
+Основный класс: <code>EnkaGenshinGeneration</code> содержит следующие аргументы: <code>lang</code>,<code>img</code>,<code>charterImg</code>,<code>name</code>,<code>adapt</code>,<code>randomImg</code>,<code>hide</code>,<code>dowload</code>,<code>namecard</code>
 
 ### Описание аргументов класса:
 * <code>lang</code> - Для изменения языка, поддерживаемые языки можно найти ниже (По умолчанию Русский)
@@ -89,14 +89,23 @@ print(result)
 * Значение: bool
 * Пример bool: ```EnkaGenshinGeneration(dowload = True)```
 -----
-Основная функция класса: <code>start</code> принимает аргумент ```uids```
+* <code>namecard</code> - Заменяет фон изображения карты игрока изображениями персонажей. (Используется только для второго шаблона.)
+* Значение: bool
+* Пример bool: ```EnkaGenshinGeneration(dowload = True)```
+
+
+-----
+Основная функция класса: <code>start</code> принимает аргумент ```uids``` и ```template```.
 ### Описание аргументов функции:
 * ```uids``` - Игровой UID в игре Genshin Impact.
 * Значение: int, str
 * Пример int: ```EnkaGenshinGeneration().start(uids = 757562748)```
 * Пример str один UID: ```EnkaGenshinGeneration().start(uids = 757562748)```
 * Пример str два и больше UID: ```EnkaGenshinGeneration().start(uids = "757562748,544523587,874385763")```
-
+-----
+* ```template``` - Изменяет шаблон карты персонажа.
+* Значение: int, str
+* Пример int: ```EnkaGenshinGeneration().start(uids = ..., template = 2)```
 
 ## Поддерживаемые языки
 | Язык|  Код | Язык |  Код |
