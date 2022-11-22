@@ -104,7 +104,7 @@ print(result)
 * Пример str два и больше UID: ```EnkaGenshinGeneration().start(uids = "757562748,544523587,874385763")```
 -----
 * ```template``` - Изменяет шаблон карты персонажа.
-* Значение: int, str
+* Значение: int
 * Пример int: ```EnkaGenshinGeneration().start(uids = ..., template = 2)```
 
 ## Поддерживаемые языки
