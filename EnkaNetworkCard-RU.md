@@ -63,7 +63,8 @@ _Спасибо за пример и совет: [Gaurav Mandal](https://github.
 
 ## Исправления ошибки с async:
 Windows могут столкнуться с ошибкой: ```RuntimeError: Event loop isclosed```, если это произойдет, то вы должны установить переменную ```FIX_ASYNCIO_WIN = True```
-###Example
+
+### Example
 ``` python 
 from enkanetworkcard import encbanner
 
