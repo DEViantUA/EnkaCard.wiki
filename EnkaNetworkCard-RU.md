@@ -10,7 +10,7 @@
 ## Навигация
 * Установка
 * Зависимости
-* Запуск
+* Запуск в асинхрон
 * Классы/Методы/Аргументы и их описание.
 * Поддерживаемые языки
 * Демонстрация результатов
@@ -24,7 +24,6 @@ pip install enkanetworkcard
 
 ### Зависимости:
   Зависимости, которые необходимо установить для работы библиотеки:
-  * googletrans-3.1.0a0
   * Pillow
   * requests
   * io
@@ -46,9 +45,34 @@ result = ENC.start(uids = 724281429)
 print(result)
 
 ```
+## Запуск в асинхрон:
+
+``` python
+from enkanetworkcard import aioenkbanner
+import asyncio
+
+async def card():
+    ENC = aioenkbanner.EnkaGenshinGeneration()
+    return await ENC.start(uids = 724281429)
+
+result = asyncio.run(card()) 
+
+print(result)
+```
+_Спасибо за пример и совет: [Gaurav Mandal](https://github.com/GauravM512)_
+
+## Исправления ошибки с async:
+Windows могут столкнуться с ошибкой: ```RuntimeError: Event loop isclosed```, если это произойдет, то вы должны установить переменную ```FIX_ASYNCIO_WIN = True```
+###Example
+``` python 
+from enkanetworkcard import encbanner
+
+ENC = encbanner.EnkaGenshinGeneration() 
+ENC.FIX_ASYNCIO_WIN = True
+```
 
 ## Классы/Методы/Аргументы и их описание.:
-Основный класс: <code>EnkaGenshinGeneration</code> содержит следующие аргументы: <code>lang</code>,<code>img</code>,<code>charterImg</code>,<code>name</code>,<code>adapt</code>,<code>randomImg</code>,<code>hide</code>,<code>dowload</code>,<code>namecard</code>
+Основный класс: <code>EnkaGenshinGeneration</code> содержит следующие аргументы: <code>lang</code>,<code>img</code>,<code>charterImg</code>,<code>name</code>,<code>adapt</code>,<code>randomImg</code>,<code>hide</code>,<code>dowload</code>,<code>namecard</code>,<code>splash</code>
 
 ### Описание аргументов класса:
 * <code>lang</code> - Для изменения языка, поддерживаемые языки можно найти ниже (По умолчанию Русский)
@@ -92,7 +116,10 @@ print(result)
 * <code>namecard</code> - Заменяет фон изображения карты игрока изображениями персонажей. (Используется только для второго шаблона.)
 * Значение: bool
 * Пример bool: ```EnkaGenshinGeneration(dowload = True)```
-
+-----
+* <code>splash</code> - Отображает сплеш-арты персонажей в костюмах
+* Values: bool
+* Example bool: ```EnkaGenshinGeneration(splash= True)```
 
 -----
 Основная функция класса: <code>start</code> принимает аргумент ```uids``` и ```template```.
