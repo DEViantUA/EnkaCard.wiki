@@ -2,7 +2,7 @@
  <img src="https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/banner.jpg" alt="Баннер"/>
 </p>
 
-**<p align="center"> <a href="https://github.com/DEViantUA/EnkaNetworkCard/wiki/EnkaNetworkCard-EN">English version</a> | <a href="https://github.com/DEViantUA/EnkaNetworkCard/tree/main/Example">Примеры</a> </p>**
+**<p align="center"> <a href="https://github.com/DEViantUA/EnkaNetworkCard/wiki/EnkaNetworkCard-EN">English version</a> | <a href="https://github.com/DEViantUA/EnkaNetworkCard/tree/main/Example">Примеры</a>  | <a href = "https://discord.gg/SJ3d9x4e"> Discord <a> </p>**
 
 # EnkaNetworkCard
 Оболочка для [EnkaNetwork.py](https://github.com/mrwan200/EnkaNetwork.py) для создания карточек персонажей в Python.
