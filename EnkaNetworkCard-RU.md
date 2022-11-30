@@ -71,6 +71,23 @@ from enkanetworkcard import encbanner
 ENC = encbanner.EnkaGenshinGeneration() 
 ENC.FIX_ASYNCIO_WIN = True
 ```
+## Получить витрину персонажей:
+```profile``` - Полезная функция для разработчиков ботов. Получайте информацию о персонажах из витрины, для их дальнейшего использования.
+
+### Пример
+``` python
+from enkanetworkcard import encbanner
+
+ENC = encbanner.EnkaGenshinGeneration()
+resultProfile = ENC.profile(uid = 724281429, image = False)
+result = ENC.start(uids = 724281429, name = resultProfile["charactersArg"])
+
+print(result)
+```
+Функция: ```profile``` возвращает: ```characters```, ```charactersArg```, ```img```
+- ```characters``` - Информация о персонажах.
+- ```charactersArg``` - Список имен персонажей, для их дальнейшего использования в ```start()```
+- ```img``` - Сгенерированное изображение витрины.
 
 ## Классы/Методы/Аргументы и их описание.:
 Основный класс: <code>EnkaGenshinGeneration</code> содержит следующие аргументы: <code>lang</code>,<code>img</code>,<code>charterImg</code>,<code>name</code>,<code>adapt</code>,<code>randomImg</code>,<code>hide</code>,<code>dowload</code>,<code>namecard</code>,<code>splash</code>
@@ -93,7 +110,7 @@ ENC.FIX_ASYNCIO_WIN = True
 * Значение dict - Работает со всеми значениями из <code>img</code> кроме list
 * Пример dict: ```EnkaGenshinGeneration(charterImg = {"Кли": Image.open("img.png"), "Альбедо": "img.png", "Сяо": "https//...image.png"})```
 -----
-* <code>name</code> - Needed if you want to get certain characters.
+* <code>name</code> - Нужен, если вы хотите получить определенных персонажей.
 * Значение: str
 * Пример str для одного персонажа: ```EnkaGenshinGeneration(name = "Klee")```
 * Пример str для двух и больше персонажей: ```EnkaGenshinGeneration(name = "Klee, Albedo, ...")```
@@ -123,7 +140,7 @@ ENC.FIX_ASYNCIO_WIN = True
 * Example bool: ```EnkaGenshinGeneration(splash= True)```
 
 -----
-Основная функция класса: <code>start</code> принимает аргумент ```uids``` и ```template```.
+Основная функция класса: <code>start</code> принимает аргумент ```uids```,```template``` и ```name```.
 ### Описание аргументов функции:
 * ```uids``` - Игровой UID в игре Genshin Impact.
 * Значение: int, str
@@ -134,6 +151,21 @@ ENC.FIX_ASYNCIO_WIN = True
 * ```template``` - Изменяет шаблон карты персонажа.
 * Значение: int
 * Пример int: ```EnkaGenshinGeneration().start(uids = ..., template = 2)```
+-----
+* <code>name</code> - Нужен, если вы хотите получить определенных персонажей.
+* Значение: str
+* Пример str для одного персонажа: ```EnkaGenshinGeneration(name = "Klee")```
+* Пример str для двух и больше персонажей: ```EnkaGenshinGeneration(name = "Klee, Albedo, ...")```
+
+Дополнительная функция класса: <code>profile</code> принимает ```uid```, ```image``` аргументы.
+* ```uid``` - Игровой UID в игре Genshin Impact.
+* Значение: int
+* Пример int: ```EnkaGenshinGeneration().profile(uids = 757562748)```
+-----
+* ```image``` - Создайте изображение витрины. (True по умолчанию)
+* Значение: bool
+* Пример bool: ```EnkaGenshinGeneration().profile(uid = 757562748б, image = False)```
+
 
 ## Поддерживаемые языки
 | Язык|  Код | Язык |  Код |
