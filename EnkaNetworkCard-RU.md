@@ -11,16 +11,23 @@
 * Установка
 * Зависимости
 * Запуск в асинхрон
+* Исправление ошибки async
+* ENC
 * Классы/Методы/Аргументы и их описание.
 * Поддерживаемые языки
 * Демонстрация результатов
 
 ## Установка:
 
+### Синхронная версия:
 ```
 pip install enkanetworkcard
 ```
-Або скопируйте данный репозиторий.
+
+### Асинхронная версия:
+```
+pip install aioenkanetworkcard
+```
 
 ### Зависимости:
   Зависимости, которые необходимо установить для работы библиотеки:
@@ -37,24 +44,24 @@ pip install enkanetworkcard
 ## Запуск:
 ``` python
 from enkanetworkcard import encbanner
+import asyncio
 
 ENC = encbanner.EnkaGenshinGeneration() 
-
-result = ENC.start(uids = 724281429)
-
+encR = asyncio.run(client.enc(uids = "811455610"))
+result = ENC.start(encR encR)
 print(result)
 
 ```
 ## Запуск в асинхрон:
 
 ``` python
-from enkanetworkcard import aioenkbanner
+from aioenkanetworkcard import enkbanner
 import asyncio
 
 async def card():
-    ENC = aioenkbanner.EnkaGenshinGeneration()
-    return await ENC.start(uids = 724281429)
-
+    ENC = encbanner.EnkaGenshinGeneration()
+    encR = await client.enc(uids = "811455610")
+    return await ENC.start(enc = encR)
 result = asyncio.run(card()) 
 
 print(result)
@@ -71,16 +78,29 @@ from enkanetworkcard import encbanner
 ENC = encbanner.EnkaGenshinGeneration() 
 ENC.FIX_ASYNCIO_WIN = True
 ```
+
+## ENC:
+```enc``` - Асинхронная функция для получения информации от enkanetwork.py и оформления ее в нужном формате.
+### Example
+``` python
+from enkanetworkcard import encbanner
+import asyncio
+ENC = encbanner.EnkaGenshinGeneration() 
+encR = asyncio.run(client.enc(uids = "811455610"))
+```
+
 ## Получить витрину персонажей:
 ```profile``` - Полезная функция для разработчиков ботов. Получайте информацию о персонажах из витрины, для их дальнейшего использования.
 
 ### Пример
 ``` python
 from enkanetworkcard import encbanner
+import asyncio
 
 ENC = encbanner.EnkaGenshinGeneration()
-resultProfile = ENC.profile(uid = 724281429, image = False)
-result = ENC.start(uids = 724281429, name = resultProfile["charactersArg"])
+encR = asyncio.run(client.enc(uids = "811455610"))
+resultProfile = ENC.profile(enc = encR, image = False)
+result = ENC.start(enc = encR, name = resultProfile["charactersArg"])
 
 print(result)
 ```
@@ -140,13 +160,12 @@ print(result)
 * Example bool: ```EnkaGenshinGeneration(splash= True)```
 
 -----
-Основная функция класса: <code>start</code> принимает аргумент ```uids```,```template``` и ```name```.
+Основная функция класса: <code>start</code> принимает аргумент ```enc```,```template``` и ```name```.
 ### Описание аргументов функции:
-* ```uids``` - Игровой UID в игре Genshin Impact.
-* Значение: int, str
-* Пример int: ```EnkaGenshinGeneration().start(uids = 757562748)```
-* Пример str один UID: ```EnkaGenshinGeneration().start(uids = 757562748)```
-* Пример str два и больше UID: ```EnkaGenshinGeneration().start(uids = "757562748,544523587,874385763")```
+* ```enc``` - The result returned by EnkaGenshinGeneration().enc()
+* ```encR = async.run(EnkaGenshinGeneration().enc(uids = 757562748))```
+* ```EnkaGenshinGeneration().start(enc = encR)```
+
 -----
 * ```template``` - Изменяет шаблон карты персонажа.
 * Значение: int
@@ -157,10 +176,10 @@ print(result)
 * Пример str для одного персонажа: ```EnkaGenshinGeneration(name = "Klee")```
 * Пример str для двух и больше персонажей: ```EnkaGenshinGeneration(name = "Klee, Albedo, ...")```
 
-Дополнительная функция класса: <code>profile</code> принимает ```uid```, ```image``` аргументы.
-* ```uid``` - Игровой UID в игре Genshin Impact.
-* Значение: int
-* Пример int: ```EnkaGenshinGeneration().profile(uids = 757562748)```
+Дополнительная функция класса: <code>profile</code> принимает ```enc```, ```image``` аргументы.
+* ```enc``` - Результат, возвращаемый EnkaGenshinGeneration().enc()
+* ```encR = async.run(EnkaGenshinGeneration().enc(uids = 757562748))```
+* ```EnkaGenshinGeneration().profile(enc = encR)```
 -----
 * ```image``` - Создайте изображение витрины. (True по умолчанию)
 * Значение: bool
