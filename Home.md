@@ -12,7 +12,7 @@
 |``character_id`` | Comma-separated list of character IDs to generate | ``str`` | ``character_id = "10000079,10000037"``|
 | ``hide_uid`` | Whether to display the UID on the card or not | ``bool`` | ``hide_uid = True``|
 | ``save`` | Save the generation result to storage media? | ``bool`` | ``save= True`` |
-| ``pickle`` | Dictionary with settings for pickle cache operation | ``dict`` | How to use is described here: [Pickle](https://github.com/DEViantUA/EnkaCard)
+| ``pickle`` | Dictionary with settings for pickle cache operation | ``dict`` | How to use is described here: [Pickle](https://github.com/DEViantUA/EnkaCard/wiki/Pickle)
 | ``agent`` | Substitute your User-Agent for requests to the api | ``str`` | ``agent = "Bot_Name"``|
 
 
