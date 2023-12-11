@@ -31,6 +31,20 @@
 |``template`` | Select a template | ``int`` or ``str``| ``template = 1``
 |``akasha`` | Add rating from Akasha System | ``bool``| ``akasha = True``
 
+### How to use:
+``` python
+from enkacard import encbanner
+import asyncio
+
+async def card():
+    async with encbanner.ENC(uid = "811455610") as encard:
+        return await encard.creat()
+
+result = asyncio.run(card()) 
+
+print(result)
+```
+
 ### Function Resultat:
 ``` python
 info=Info(uid='811455610', lang='en', save=False) card=[Card(id=10000060, name='Yelan', element='Water', rarity=5, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B048601810>), Card(id=10000062, name='Aloy', element='Ice', rarity=4, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B04175E910>), Card(id=10000073, name='Nahida', element='Grass', rarity=5, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B0417139D0>), Card(id=10000052, name='Raiden Shogun', element='Electric', rarity=5, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B041050250>), Card(id=10000089, name='Furina', element='Water', rarity=5, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B041872F50>), Card(id=10000087, name='Neuvillette', element='Water', rarity=5, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B0411645D0>), Card(id=10000058, name='Yae Miko', element='Electric', rarity=5, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B0486ACF90>), Card(id=10000046, name='Hu Tao', element='Fire', rarity=5, card=<PIL.Image.Image image mode=RGBA size=1511x1301 at 0x1B0410B9F90>)] character_id=['10000060', '10000062', '10000073', '10000052', '10000089', '10000087', '10000058', '10000046'] character_name=['Yelan', 'Aloy', 'Nahida', 'Raiden Shogun', 'Furina', 'Neuvillette', 'Yae Miko', 'Hu Tao'] pickle_size=None
@@ -71,6 +85,20 @@ info=Info(uid='811455610', lang='en', save=False) card=[Card(id=10000060, name='
 |-------------|---------|-------------|---------|
 |``card`` | Generate a card or not | ``bool`` | ``card = True``
 |``background`` | Replace the background with your image | ``str``| ``background = "Link"``
+
+### How to use:
+``` python
+from enkacard import encbanner
+import asyncio
+
+async def card():
+    async with encbanner.ENC(uid = "811455610") as encard:
+        return await encard.profile(card = True)
+
+result = asyncio.run(card()) 
+
+print(result)
+```
 
 ### Function Resultat:
 ``` python
