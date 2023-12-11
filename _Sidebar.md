@@ -1,1 +1,1 @@
-![banner](https://raw.githubusercontent.com/DEViantUA/EnkaNetworkCard/main/img/banner.jpg)
+![banner](https://github.com/DEViantUA/EnkaCardDoc/blob/main/readme/BannerCard.png?raw=true)
