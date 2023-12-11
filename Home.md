@@ -1,3 +1,6 @@
+# AKASHA:
+**How to use is described here: [Akasha](https://github.com/DEViantUA/EnkaCard/wiki/Akasha)**
+
 # ENC:
 
 **Main class for generating character cards**
