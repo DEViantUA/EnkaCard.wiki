@@ -45,15 +45,47 @@ info=Info(uid='811455610', lang='en', save=False) card=[Card(id=10000060, name='
 - card.rarity- Character rarity.
 - card.card - Generated character card.
 
-``character_id`` - List of all character ids for the user
+``character_id`` - List of all character ids for the user.
 
-``character_name`` - List of all character name for the user
+``character_name`` - List of all character name for the user.
 
-``pickle_size`` - If the ``size`` parameter was passed to ``pickle``, it will return data about the sizes of pickle files
+``pickle_size`` - If the ``size`` parameter was passed to ``pickle``, it will return data about the sizes of pickle files.
 
 ### Additional features of the function:
-``await get_charter()`` - Returns a sorted dictionary ``{"id": "name", ..}``
+``await result.get_charter()`` - Returns a sorted dictionary ``{"id": "name", ..}``.
 
-``await resultat.get_charter(setting=True)`` - Returns a sorted dictionary ``{"id": "name", ..}`` Only those characters specified in ``character_id``
+``await result.get_charter(setting=True)`` - Returns a sorted dictionary ``{"id": "name", ..}`` Only those characters specified in ``character_id``.
 
-``await resultat.get_charter(name=True)`` - Returns a sorted dictionary ``{"name": "id", ..}``
+``await result.get_charter(name=True)`` - Returns a sorted dictionary ``{"name": "id", ..}``.
+
+***
+
+## profile() function:
+**Function for generating a user profile card or obtaining user data.**
+
+### Function Arguments:
+| Argument |  Description | type |  Example|
+|-------------|---------|-------------|---------|
+|``card`` | Generate a card or not | ``bool`` | ``card = True``
+|``background`` | Replace the background with your image | ``str``| ``background = "Link"``
+
+### Function Resultat:
+``` python
+player=Player(name='kettle', uid='811455610', lang='en', achievement=624, level=60, world_level=8, abyss='8-3', avatar=HttpUrl('https://api.ambr.top/assets/UI/UI_AvatarIcon_Paimon.png', )) characters=Characters(count=8, character_name=['Yelan', 'Aloy', 'Nahida', 'Raiden Shogun', 'Furina', 'Neuvillette', 'Yae Miko', 'Hu Tao'], character_id=['10000060', '10000062', '10000073', '10000052', '10000089', '10000087', '10000058', '10000046']) card=None
+```
+
+``player`` - User information.
+
+``characters`` - Character information.
+* characters.count - Count Character .
+* characters.character_name - List of character names.
+* characters.character_id- List of character id.
+
+``card`` - Generated profile card.
+
+### Additional features of the function:
+
+``await result.characters.get_charter()`` - Returns a sorted dictionary ``{"id": "name", ..}``.
+
+``await result.characters.get_charter(name=True)`` - Returns a sorted dictionary ``{"name": "id", ..}``.
+
