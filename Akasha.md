@@ -1,6 +1,6 @@
 ### Description:
 
-**The ``Akasha`` class allows you to add an akasha rating icon to your card, return character stats, and update stats on the ``Akasha System`` website**
+**The ``Akasha`` class allows you return character stats, and update stats on the ``Akasha System`` website**
 
 ***
 
@@ -38,7 +38,7 @@ import asyncio
 async def card():
     uid = "811455610"
     akasha = encbanner.Akasha(uid = uid)
-    await akasha.refresh()
+    await akasha.refresh(prints = True)
 
 result = asyncio.run(card()) 
 
