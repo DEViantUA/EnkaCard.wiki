@@ -9,30 +9,6 @@
 >**Akash class takes only 1 argument: ``UID``**
 
 <details>
-<summary>Add a rating icon to the card</summary>
-
-``` python
-from enkacard import encbanner
-import asyncio
-
-async def card():
-    t = 1
-    uid = "811455610"
-
-    async with encbanner.ENC(uid = uid ) as encard:
-        result = await encard.creat(template = t)
-    akasha = encbanner.Akasha(uid = uid)
-    result = await akasha.start(card = result.card[0], teample = t)
-
-    return result 
-
-result = asyncio.run(card()) 
-
-print(result)
-```
-</details>
-
-<details>
 <summary>Get user character statistics</summary>
 
 ``` python
