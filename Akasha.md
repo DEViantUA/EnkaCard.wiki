@@ -22,7 +22,7 @@ async def card():
     async with encbanner.ENC(uid = uid ) as encard:
         result = await encard.creat(template = t)
     akasha = encbanner.Akasha(uid = uid)
-    result = await akasha.start(card = result.card[0].card, teample = t)
+    result = await akasha.start(card = result.card[0], teample = t)
 
     return result 
 
