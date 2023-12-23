@@ -14,6 +14,18 @@
 [2]: https://github.com/DEViantUA/EnkaCard/blob/main/readmeFile/teample_1_adapt.png?raw=true
 </details>
 
+<details>
+<summary>2 template</summary>
+ 
+[![Adaptation][3]][3]
+ 
+[3]: https://github.com/DEViantUA/EnkaCard/blob/main/readmeFile/teample_2.png.png?raw=true
+
+[![Without Adaptation][4]][4]
+ 
+[4]: https://github.com/DEViantUA/EnkaCard/blob/main/readmeFile/teample_2_adapt.png.png?raw=true
+</details>
+
 ---
 
 ### Sample Result Profile Card:
