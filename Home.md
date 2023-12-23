@@ -1,1 +1,5 @@
-Welcome to the EnkaCard wiki!
+* [Akasha](https://github.com/DEViantUA/EnkaCard/wiki/Akasha)
+* [Documentation](https://github.com/DEViantUA/EnkaCard/wiki/Documentation)
+* [Pickle](https://github.com/DEViantUA/EnkaCard/wiki/Pickle)
+* [Resultate](https://github.com/DEViantUA/EnkaCard/wiki/Resultate)
+* [Tools](https://github.com/DEViantUA/EnkaCard/wiki/Tools)
