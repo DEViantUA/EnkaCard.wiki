@@ -42,3 +42,12 @@
 [11]: https://github.com/DEViantUA/EnkaCard/blob/main/readmeFile/profile_1_adapt.png?raw=true
 </details>
 
+<details>
+<summary>2 template</summary>
+ 
+[![Adaptation][12]][12]
+ 
+[12]: https://raw.githubusercontent.com/DEViantUA/EnkaCard/main/readmeFile/profile_2.png
+
+</details>
+
