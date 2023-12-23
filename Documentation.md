@@ -85,6 +85,7 @@ info=Info(uid='811455610', lang='en', save=False) card=[Card(id=10000060, name='
 ### Function Arguments:
 | Argument |  Description | type |  Example|
 |-------------|---------|-------------|---------|
+|``teamplate`` | Select template style | ``int`` | ``teamplate = 2``
 |``card`` | Generate a card or not | ``bool`` | ``card = True``
 |``background`` | Replace the background with your image | ``str``| ``background = "Link"``
 
